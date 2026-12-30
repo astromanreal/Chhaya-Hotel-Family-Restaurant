@@ -1,0 +1,6 @@
+{
+  "name": "Chhaya Hotel & Family Restaurant",
+  "description": "Warm hospitality and homestyle Indian flavors in Pirtand block, Chirki, Jharkhand. Explore our family dining menu, gallery, reviews, and location.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
